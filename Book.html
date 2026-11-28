@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="Bookify" content="Book Store">
+<title>Bookify</title>
+<link rel="stylesheet" href="Book.Css">
+</head>
+
+<body>
+
+<div id="container">
+
+<div id="first">
+<h1>Bookify</h1>
+<p>&nbsp;</p>
+<h1>You can choose from alot of World class <em>Books</em> online! &nbsp;</h1>
+</div>
+
+<div id="second">
+
+<hr style="border:0; border-top:2px solid #555; width:100%;">
+
+<h2>Nature:</h2>
+
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Ocean.jpg" alt="Ocean0" onclick="showBookDetails(0)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Animals.jpg" alt="Animals" onclick="showBookDetails(1)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Ocean3.jpg" alt="Ocean1" onclick="showBookDetails(2)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\World.jpg" alt="World" onclick="showBookDetails(3)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Ocean5.jpg" alt="Ocean2" onclick="showBookDetails(4)">
+
+<p>&nbsp;</p>
+
+<hr style="border:0; border-top:2px solid black; width:100%;">
+
+<h2>War &amp; Crime:</h2>
+
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Mussolini1.jpg" alt="Mussolini" onclick="showBookDetails(5)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Ww1_.jpg" alt="Ww1" onclick="showBookDetails(6)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Ww21.jpg" alt="Ww2" onclick="showBookDetails(7)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Pablo1.jpg" alt="Pablo" onclick="showBookDetails(8)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Hitler2.jpg" alt="Hitler" onclick="showBookDetails(9)">
+
+<p>&nbsp;</p>
+
+<hr style="border:0; border-top:2px solid black; width:100%;">
+
+<h2>Worldwide Tourism:</h2>
+
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Rome2.jpg" alt="Rome" onclick="showBookDetails(10)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Andalucia2.jpg" alt="Andalucia" onclick="showBookDetails(11)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Grenada1.jpg" alt="Grenada" onclick="showBookDetails(12)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Rome1.jpg" alt="Rome" onclick="showBookDetails(13)">
+<img src="C:\Users\PC\Desktop\YM\C\Front End\Book Store\Madrid1.jpg" alt="Madrid" onclick="showBookDetails(14)">
+
+<hr style="border:0; border-top:2px solid #555; width:100%;">
+
+</div>
+</div>
+<!---->
+
+<div id="bookModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <img id="bookImage" src="" alt="Book Cover">
+
+        <h2 id="bookTitle"></h2>
+
+        <p id="bookAuthor"></p>
+
+        <p id="bookCategory"></p>
+
+        <p id="bookPrice"></p>
+
+        <p id="bookDescription"></p>
+
+    </div>
+
+</div>
+
+
+
+
+<script src="Books.js"></script>
+
+</body>
+</html>
